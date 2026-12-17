@@ -1,0 +1,363 @@
+.demo-strip,
+.demo-info,
+.demo-actions,
+.demo-actions button,
+.page-footer a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.demo-strip {
+  justify-content: space-between;
+  gap: 16px;
+  padding: 13px 17px;
+  background: #edf6ff;
+  border: 1px solid #d5e8fb;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  color: #124e89;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.demo-info svg {
+  flex-shrink: 0;
+  color: #107ce4;
+}
+.demo-info strong {
+  font-weight: 650;
+}
+.demo-info span {
+  color: #3e5d7c;
+  font-size: 12px;
+  margin-left: 12px;
+}
+.demo-actions button {
+  color: #165d9e;
+  gap: 6px;
+  white-space: nowrap;
+  font-weight: 600;
+  font-size: 12px;
+  padding: 8px;
+  border-radius: 7px;
+}
+.demo-actions button:hover {
+  background: #d9ebfc;
+}
+.demo-actions .demo-compare {
+  background: white;
+  border: 1px solid #c2def7;
+  padding-inline: 12px;
+}
+.app-shell .compare-bar {
+  left: 50%;
+}
+.app-shell .page-footer {
+  font-size: 11px;
+  color: #54667f;
+}
+.app-shell .page-footer a {
+  color: #1d69ac;
+  gap: 4px;
+}
+.app-shell .page-footer a:hover {
+  text-decoration: underline;
+}
+.app-shell .stat-card small,
+.app-shell .card-metrics small {
+  color: #56667b;
+}
+.app-shell .demo-art svg {
+  display: block;
+}
+.app-shell .table-thumbnail svg {
+  width: 100%;
+  height: 100%;
+}
+.app-shell span.table-product-name:hover {
+  color: inherit;
+  text-decoration: none;
+}
+@media (max-width: 1050px) {
+  .demo-info span {
+    display: block;
+    margin: 2px 0 0;
+  }
+}
+@media (max-width: 760px) {
+  .demo-strip {
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+    padding: 12px 14px;
+  }
+  .demo-info {
+    align-items: flex-start;
+  }
+  .demo-actions {
+    justify-content: space-between;
+    gap: 4px;
+  }
+  .demo-actions button {
+    padding: 8px 4px;
+  }
+  .app-shell .compare-bar {
+    max-width: 96vw;
+    padding: 10px;
+    gap: 9px;
+    justify-content: space-between;
+    bottom: 10px;
+  }
+  .app-shell .compare-bar .button {
+    padding: 9px;
+  }
+}
+@media (max-width: 600px) {
+  .app-shell .product-grid {
+    grid-template-columns: 1fr;
+  }
+  .app-shell .card-metrics {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .app-shell .card-metrics > div:last-child {
+    display: block;
+  }
+  .app-shell .card-metrics small {
+    font-size: 11px;
+  }
+}
+.app-shell .art-opener {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+}
+.app-shell .product-list .art-opener {
+  height: 100%;
+}
+.app-shell .art-opener:focus-visible {
+  outline: 3px solid #1a85f4;
+  outline-offset: -3px;
+}
+.app-shell .card-art .source-tag {
+  pointer-events: none;
+}
+.app-shell .card-art:hover .demo-art svg {
+  transform: scale(1.035);
+}
+.app-shell .page-heading p,
+.app-shell .search-field input {
+  color: #576d87;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.app-shell .table-sample-warning {
+  font-size: 11px;
+  color: #755918;
+}
+.app-shell .table-product-name {
+  font-size: 13px;
+  max-height: 42px;
+}
+.app-shell .cell-subtitle,
+.app-shell .table-seller,
+.app-shell .table-observed {
+  font-size: 11px;
+  color: #5f6e87;
+}
+.app-shell .table-seller svg {
+  flex: none;
+}
+.app-shell .stat-label {
+  font-size: 12px;
+  color: #50647d;
+  font-weight: 500;
+}
+.app-shell .stat-card small,
+.app-shell .card-metrics span,
+.app-shell .compare-check,
+.app-shell .card-category,
+.app-shell .priority-label,
+.app-shell .confidence {
+  font-size: 11px;
+  color: #516784;
+}
+.app-shell .product-name {
+  font-size: 16px;
+}
+.app-shell .stat-value {
+  margin: 9px 0 6px;
+  font-size: 25px;
+  color: #183e60;
+}
+.app-shell .stat-card {
+  padding: 14px 18px;
+}
+.app-shell .stats-row {
+  margin-bottom: 22px;
+}
+.app-shell .page-heading {
+  margin-bottom: 18px;
+}
+.app-shell .section-heading {
+  margin-bottom: 14px;
+}
+.app-shell .product-grid:not(.product-list) .product-art {
+  height: 156px;
+}
+.app-shell .filter-bar select,
+.app-shell .sort-row,
+.app-shell .sort-row select {
+  font-size: 11px;
+  color: #465c77;
+}
+.app-shell .card-metrics strong {
+  font-size: 15px;
+}
+.app-shell .card-metrics span {
+  line-height: 1.3;
+}
+@media (min-width: 1250px) {
+  .app-shell .product-grid:not(.product-list) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .app-shell .page-heading p {
+    font-size: 12px;
+    margin-top: 4px;
+  }
+  .app-shell .stat-card {
+    padding: 10px 9px;
+  }
+  .app-shell .stat-label {
+    font-size: 11px;
+    line-height: 1.35;
+    min-height: 30px;
+  }
+  .app-shell .stat-value {
+    font-size: 21px;
+    margin: 6px 0 0;
+  }
+  .app-shell .stat-card small,
+  .app-shell .stat-chip,
+  .app-shell .mini-bars {
+    display: none;
+  }
+  .app-shell .stats-row {
+    gap: 7px;
+    margin-bottom: 18px;
+  }
+  .app-shell .section-heading h2 {
+    font-size: 14px;
+  }
+  .app-shell .search-field input {
+    font-size: 12px;
+  }
+  .app-shell .demo-info span,
+  .app-shell .table-sample-warning {
+    font-size: 11px;
+  }
+}
+@media (max-width: 530px) {
+  .app-shell .explorer-grid {
+    grid-template-columns: 1fr;
+  }
+  .app-shell .page-content {
+    padding-top: 16px;
+  }
+  .app-shell .page-heading {
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .app-shell .demo-strip {
+    margin-bottom: 14px;
+  }
+  .app-shell .demo-actions button {
+    font-size: 11px;
+  }
+  .app-shell .nav-item {
+    font-size: 11px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .app-shell .demo-art svg {
+    transition: transform 0.18s ease;
+  }
+}
+.app-shell .compare-table th,
+.app-shell .modal-header h2,
+.app-shell .experiment-card h3 {
+  color: #164d7a;
+}
+.app-shell .compare-table td:first-child,
+.app-shell .field > span,
+.app-shell .form-intro,
+.app-shell .grid-metrics small {
+  color: #405c78;
+}
+.app-shell .field > span,
+.app-shell .grid-metrics small,
+.app-shell .compare-table td {
+  font-size: 12px;
+}
+.app-shell .compare-table th small {
+  color: #627c92;
+  font-size: 9px;
+}
+.app-shell .grid-metrics strong {
+  font-size: 13px;
+  color: #203b56;
+}
+.app-shell .grid-metrics small {
+  font-size: 10px;
+}
+.app-shell .grid-card-top,
+.app-shell .mini-sample-badge,
+.app-shell .source-tag {
+  font-size: 9px;
+}
+.app-shell .grid-card-top label,
+.app-shell .grid-card-top > span {
+  font-size: 11px;
+}
+.app-shell .table-sample-warning strong {
+  font-size: 11px;
+}
+.app-shell .dialog input,
+.app-shell .detail-form input,
+.app-shell .detail-form select {
+  font-size: 13px;
+}
+@media (max-width: 720px) {
+  .app-shell .compare-table {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+  }
+  .app-shell .compare-table-wrap {
+    padding: 14px 10px;
+  }
+  .app-shell .compare-table td,
+  .app-shell .compare-table th {
+    font-size: 11px;
+    padding: 10px 5px;
+    overflow-wrap: anywhere;
+  }
+  .app-shell .compare-table th small {
+    font-size: 8px;
+    letter-spacing: 0;
+  }
+  .app-shell .compare-table-wrap .form-intro {
+    padding: 0 7px;
+    margin-bottom: 9px;
+  }
+  .app-shell .compare-bar {
+    font-size: 10px;
+  }
+  .app-shell .compare-bar .button {
+    font-size: 10px;
+  }
+  .app-shell .field > span {
+    font-size: 11px;
+  }
+}

@@ -2,6 +2,12 @@
 
 A product research and experiment workspace for ecommerce. DropLab helps you decide **what deserves a small test**, then compare actual results against your costs. It does not promise that an ad, trend, or high score is a winning product.
 
+## Interactive demo
+
+[Try DropLab in your browser](https://davidpu4.github.io/DropLab/). Open a product to change its costs or choose **Compare examples** to see two products side by side. Discover uses fictional listings and sales histories. Edits stay in your tab. Export a backup to keep your work.
+
+This branch publishes the static demo from `docs/`. Rebuild it with `npm run demo:build` after installing dependencies. See [the main branch](https://github.com/DavidPu4/DropLab) for the desktop source and live discovery setup.
+
 ## Windows desktop app
 
 Get the portable Windows build from the [latest GitHub release](https://github.com/DavidPu4/DropLab/releases/latest).

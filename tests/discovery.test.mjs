@@ -164,3 +164,13 @@ test('history survives backup round trips while old feeds stay unchanged and mal
   assert.throws(()=>validateBackup({products:[],experiments:[],discovery:{leads:[],history:{[lead.id]:Array(31).fill(point(lead.observedAt,100))}}}),/30 observations/);
   assert.throws(()=>validateBackup({products:[],experiments:[],discovery:{leads:[],history:JSON.parse('{"__proto__":[]}')}}),/invalid product key/);
 });
+
+test('only fictional discovery leads can omit a product destination', () => {
+  const fixture = makeLead({ acquisition: 'demo', productUrl: '', sellerUrl: '', imageUrl: '' });
+  const saved = discoveryLeadToProduct(fixture);
+  assert.equal(saved.sourceType, 'demo');
+  assert.equal(saved.sourceUrl, '');
+  assert.equal(normalizeProduct(saved, 'demo').marketplace.acquisition, 'demo');
+  assert.equal(normalizeDiscoveryLead({ ...fixture, acquisition: 'live' }), null);
+  assert.equal(normalizeDiscoveryLead({ ...fixture, productUrl: 'https://example.org' }), null);
+});

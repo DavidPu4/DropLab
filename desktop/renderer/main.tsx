@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { createRoot } from 'react-dom/client';
 import '../../app/globals.css';
 import Home from '../../app/page';
+import './demo.css';
 
 function DesktopApp() {
   useEffect(() => { document.documentElement.dataset.desktopReady = 'true'; }, []);
