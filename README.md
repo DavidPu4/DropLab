@@ -4,7 +4,9 @@ A product research and experiment workspace for ecommerce. DropLab helps you dec
 
 ## Interactive demo
 
-[Try DropLab in your browser](https://davidpu4.github.io/DropLab/). Open a product to change its costs or choose **Compare examples** to see two products side by side. Discover uses fictional listings and sales histories. Edits stay in your tab. Export a backup to keep your work.
+[Try DropLab in your browser](https://davidpu4.github.io/DropLab/). Start in **Profit lab** and try **20% off**. Drag the chart to find how many orders you would need to cover the campaign. Save two scenarios to **My research** to compare projected profit, or use **Custom product** for your own numbers.
+
+The six product illustrations are generated. Prices link to US manufacturer references, including historical launch prices. All costs and sales assumptions are editable. Discover uses fictional listings and sales histories. Saved research stays in your tab. Export a JSON backup to keep your work.
 
 This branch publishes the static demo from `docs/`. Rebuild it with `npm run demo:build` after installing dependencies. See [the main branch](https://github.com/DavidPu4/DropLab) for the desktop source and live discovery setup.
 
